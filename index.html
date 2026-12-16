@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Restartrip Love · מופע משנה תודעה לארגונים | אטיקה אלקלעי</title>
+<meta name="description" content="Restartrip Love - מופע משנה תודעה. מוזיקה אלקטרונית יחד עם ריסטארט קוונטי שיוצרים חוויה יוצאת דופן לארגונים, כנסים וימי חברה.">
+<meta property="og:title" content="Restartrip Love · מופע משנה תודעה">
+<meta property="og:description" content="מוזיקה. ריסטארט. ריקוד. אנרגיה חדשה לעשייה יוצאת דופן.">
+<meta property="og:image" content="assets/show-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,400..700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#130b1c;--bg2:#1c1128;--card:#22152f;--cream:#f7e8ce;--muted:#cbbca4;--gold:#e2b45a;--gold2:#f3d79a;--gold3:#b8862f;--pink:#ff4fb8;--line:rgba(226,180,90,.28)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Open Sans",system-ui,sans-serif;background:var(--bg);color:var(--cream);line-height:1.75;font-size:17px;-webkit-font-smoothing:antialiased}
+img,video{max-width:100%;display:block}
+.wrap{max-width:860px;margin:0 auto;padding:0 22px}
+section{padding:84px 0;position:relative}
+.glow::before{content:"";position:absolute;inset:0;background:radial-gradient(600px 380px at 85% 20%,rgba(160,40,140,.22),transparent 70%),radial-gradient(520px 360px at 10% 85%,rgba(226,180,90,.10),transparent 70%);pointer-events:none}
+.gold{background:linear-gradient(100deg,var(--gold2),var(--gold) 45%,var(--gold3));-webkit-background-clip:text;background-clip:text;color:transparent}
+.eyebrow{display:inline-block;color:var(--gold);font-weight:700;letter-spacing:.04em;font-size:15px;margin-bottom:14px}
+h2{font-size:clamp(28px,4.4vw,40px);line-height:1.3;font-weight:700;margin-bottom:22px;text-align:center}
+h2 em{font-style:italic;font-weight:600}
+p+p{margin-top:14px}
+.center{text-align:center}
+.lead{font-size:clamp(18px,2.2vw,21px);color:var(--cream)}
+.soft{color:var(--muted)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:17px 34px;border-radius:12px;font-weight:700;font-size:18px;color:#1c1128;text-decoration:none;background:linear-gradient(100deg,#f7e3b8,var(--gold) 55%,var(--gold3));box-shadow:0 10px 30px rgba(226,180,90,.25);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 38px rgba(226,180,90,.38)}
+.card{background:linear-gradient(180deg,rgba(43,26,58,.85),rgba(26,16,36,.9));border:1px solid var(--line);border-radius:20px;padding:34px 30px;box-shadow:0 0 40px rgba(226,180,90,.08)}
+hr.sep{border:0;height:1px;background:linear-gradient(90deg,transparent,var(--line),transparent);margin:0}
+
+/* hero */
+.hero{min-height:100svh;display:flex;align-items:center;padding:60px 0 70px;background:linear-gradient(180deg,rgba(19,11,28,.25),rgba(19,11,28,.92) 85%),url(assets/cosmic.jpg) center/cover no-repeat;text-align:center}
+.hero .brand{width:150px;margin:0 auto 34px;opacity:.95}
+.hero h1{font-size:clamp(28px,4.6vw,44px);font-weight:600;line-height:1.35;margin-bottom:34px}
+.hero h1 em{font-style:italic}
+.hero .logo{width:min(480px,88%);margin:0 auto 26px;filter:drop-shadow(0 0 30px rgba(255,79,184,.25))}
+.hero .sub{font-size:clamp(17px,2.2vw,20px);max-width:620px;margin:0 auto}
+.trio{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:28px 0 36px}
+.trio span{border:1px solid var(--line);border-radius:999px;padding:7px 20px;color:var(--gold2);font-weight:600;background:rgba(34,21,47,.6)}
+.hero .note{margin-top:16px;font-size:14px;color:var(--muted)}
+
+/* video */
+.video-box{border-radius:22px;overflow:hidden;border:1px solid var(--line);box-shadow:0 0 60px rgba(255,79,184,.14);margin-top:34px;background:#000}
+.video-box video{width:100%;aspect-ratio:16/9;object-fit:cover}
+
+/* story */
+.story p{font-size:18px}
+.story .pull{font-size:clamp(20px,2.6vw,24px);font-weight:700;margin-top:26px}
+
+/* journey */
+.shifts{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:30px 0}
+.shifts div{border:1px solid var(--line);border-radius:14px;padding:16px;text-align:center;font-weight:700;font-size:18px;background:rgba(34,21,47,.55)}
+.shifts div span{color:var(--muted);font-weight:400}
+.badge{display:inline-block;margin-bottom:18px;background:rgba(255,79,184,.12);color:#ffb3e0;border:1px solid rgba(255,79,184,.35);border-radius:999px;padding:6px 18px;font-weight:600;font-size:15px}
+
+/* lists */
+.ticks{list-style:none;display:grid;gap:14px;margin:26px 0}
+.ticks li{position:relative;padding-right:36px;font-size:18px}
+.ticks li::before{content:"";position:absolute;right:0;top:.45em;width:20px;height:20px;border-radius:50%;background:linear-gradient(135deg,var(--gold2),var(--gold3));box-shadow:0 0 12px rgba(226,180,90,.4)}
+.ticks li::after{content:"";position:absolute;right:7px;top:calc(.45em + 5px);width:5px;height:9px;border:solid #1c1128;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.events{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:28px 0}
+.events div{border:1px solid var(--line);border-radius:16px;padding:22px 16px;text-align:center;font-weight:600;background:rgba(34,21,47,.55)}
+
+/* testimonials */
+.shots{columns:2;column-gap:16px;margin-top:30px}
+.shots img{width:100%;border-radius:14px;margin-bottom:16px;break-inside:avoid;border:1px solid var(--line)}
+
+/* people */
+.person{display:grid;grid-template-columns:260px 1fr;gap:34px;align-items:center}
+.person img{border-radius:20px;border:1px solid var(--line);aspect-ratio:3/4;object-fit:cover;width:100%}
+.person h3{font-size:26px;margin-bottom:6px}
+.person .role{color:var(--gold);font-weight:600;margin-bottom:16px;font-size:16px}
+.sign{margin-top:20px;font-style:italic;color:var(--gold2)}
+.team{display:grid;gap:24px}
+
+/* cta */
+.final{text-align:center}
+.wa-float{position:fixed;left:18px;bottom:18px;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 26px rgba(0,0,0,.4);z-index:20}
+.wa-float svg{width:30px;height:30px;fill:#fff}
+footer{text-align:center;padding:40px 20px 90px;color:var(--muted);font-size:14px}
+footer img{width:120px;margin:0 auto 12px;opacity:.8}
+
+@media (max-width:700px){
+ body{font-size:16px}
+ section{padding:62px 0}
+ .card{padding:26px 20px}
+ .events{grid-template-columns:1fr 1fr}
+ .shots{columns:1}
+ .person{grid-template-columns:1fr;gap:22px}
+ .person img{max-width:300px;margin:0 auto}
+ .btn{width:100%;justify-content:center;font-size:17px;padding:16px 20px}
+}
+</style>
+</head>
+<body>
+
+<!-- 1. hero -->
+<header class="hero">
+ <div class="wrap">
+  <img class="brand" src="assets/ettyka-logo.png" alt="Ettyka Alkalay">
+  <h1>מה היה קורה אם הייתם יכולים <em class="gold">לצאת לרגע מהאוטומט</em> ולגלות מחדש למה אתם מסוגלים?</h1>
+  <img class="logo" src="assets/show-logo.png" alt="Restartrip Love">
+  <p class="sub"><strong class="gold">Restartrip Love - מופע משנה תודעה</strong><br>מוזיקה אלקטרונית יחד עם ריסטארט קוונטי שיוצרים חוויה יוצאת דופן.</p>
+  <div class="trio"><span>מוזיקה</span><span>ריסטארט</span><span>ריקוד</span></div>
+  <p class="sub soft" style="margin-bottom:30px">אנרגיה חדשה לעשייה יוצאת דופן.</p>
+  <a class="btn cta" href="#contact">לתיאום Restartrip Love לארגון שלכם</a>
+ </div>
+</header>
+
+<!-- 2. video -->
+<section class="glow">
+ <div class="wrap center">
+  <p class="lead">יש חוויות שאפשר לספר עליהן ויש חוויות שצריך להרגיש.</p>
+  <p class="lead gold" style="font-weight:700">זה מה שקורה כשמוזיקה, תנועה וריסטארט נפגשים:</p>
+  <div class="video-box"><video src="assets/intro.mp4" controls playsinline preload="metadata"></video></div>
+ </div>
+</section>
+<hr class="sep">
+
+<!-- 3. why -->
+<section class="story">
+ <div class="wrap">
+  <h2>למה בכלל <em class="gold">יצרתי את זה?</em></h2>
+  <div class="card">
+   <p class="lead"><strong>כולנו עסוקים בלנהל את המציאות.</strong><br>מתי בפעם האחרונה עצרנו כדי לגלות מה עוד אפשרי?</p>
+   <p>בתקופה שבה הייתי סמנכ"לית בהייטק גיליתי משהו מעניין.</p>
+   <p>לא משנה אם מדובר בעובדים, במנהלים בכירים או במנכ"לים, כמעט כולנו מסתובבים עם אותו רעש בראש.</p>
+   <p>דואגים ממה שיש וממה שאין, ממה שקרה וממה שעלול לקרות. עסוקים במשימות, ביעדים, בציפיות, בבעיות שצריך לפתור ובכל הדברים שעוד לא הספקנו.</p>
+   <p>אנחנו כל כך עסוקים בלנהל את המציאות, שלפעמים אנחנו שוכחים כמה אפשרויות אחרות בכלל עומדות בפנינו.</p>
+   <p class="pull gold">וכאן בדיוק מתחיל הריסטארט.</p>
+   <p>RestarTrip Love נולד מתוך הרצון ליצור חוויה שמאפשרת לאנשים לצאת לרגע מהשגרה, להשתחרר מהאוטומט ולפגוש את עצמם ואת העולם מנקודת מבט חדשה.</p>
+  </div>
+ </div>
+</section>
+
+<!-- 4. what happens -->
+<section class="glow">
+ <div class="wrap center">
+  <span class="badge">שעה וחצי של מסע שלא דומה לשום דבר אחר</span>
+  <h2>מה קורה <em class="gold">במהלך המופע?</em></h2>
+  <p class="lead">RestarTrip Love הוא מסע חווייתי שמשלב מוזיקה אלקטרונית עם תהליך של ריסטארט קוונטי, תוך כדי ריקוד.</p>
+  <p class="soft">במהלך המסע המשתתפים עוברים בין עבר, הווה ועתיד, מזהים סיפורים ודפוסים שמנהלים אותם, פוגשים אפשרויות חדשות ומתחברים מחדש לאנרגיה, לשמחה ולכוחות שכבר נמצאים בתוכם.</p>
+  <div class="shifts">
+   <div><span>מהראש</span> ללב.</div>
+   <div><span>מהאוטומט</span> לבחירה.</div>
+   <div><span>מהכובד</span> לקלילות.</div>
+   <div><span>מהמציאות המוכרת</span> אל האפשרויות שעוד לא העזנו לדמיין.</div>
+  </div>
+  <p class="lead">זו חוויה משנה תודעה שמשלבת בין הראש ללב, בין הגוף לנשמה.</p>
+  <p class="soft">לא צריך לדעת לרקוד ולא צריך ניסיון קודם,<br>רק להגיע ולהיות חלק ממסע בלתי נשכח לאנרגיה ומציאות חדשה.</p>
+ </div>
+</section>
+<hr class="sep">
+
+<!-- 5. org gets -->
+<section>
+ <div class="wrap">
+  <h2>מה הארגון <em class="gold">שלכם מקבל?</em></h2>
+  <div class="card">
+   <p class="lead center"><strong>כשאנשים פוגשים את עצמם אחרת, נפתחת האפשרות לעשייה אחרת.</strong></p>
+   <p class="center soft">RestarTrip Love מאפשר לארגון להעניק לאנשים שלו חוויה שיש בה הרבה מעבר לבידור.</p>
+   <ul class="ticks">
+    <li>יציאה מהשגרה ומהאוטומט.</li>
+    <li>אנרגיה חדשה, מוטיבציה, שמחה, חופש.</li>
+    <li>פתיחות מחשבתית והזדמנות לראות אפשרויות חדשות.</li>
+    <li>מפגש אנושי אחר בין עובדים, מנהלים וצוותים.</li>
+    <li>חוויה משותפת שמייצרת זיכרון רגשי חיובי.</li>
+    <li>להתמלא באנרגיות ולחזור לעשייה מנקודת מבט חדשה.</li>
+   </ul>
+   <p class="center gold" style="font-weight:700;font-size:19px">זו הזדמנות להעניק לאנשים שלכם חוויה בלתי נשכחת, משנה חיים.</p>
+  </div>
+ </div>
+</section>
+
+<!-- 6. events -->
+<section class="glow">
+ <div class="wrap center">
+  <span class="eyebrow">חוויה אחת. הרבה אפשרויות.</span>
+  <h2>לאילו אירועים <em class="gold">זה מתאים?</em></h2>
+  <p class="soft">יש אירועים שמטרתם לחגוג, יש כאלה שמטרתם לחבר ויש כאלה שרוצים להשאיר חותם.<br>RestarTrip Love יכול להשתלב ב:</p>
+  <div class="events">
+   <div>כנסים וימי עיון</div>
+   <div>ימי חברה ואירועי עובדים</div>
+   <div>אירועי הנהלה ומנהלים</div>
+   <div>אירועי לקוחות ושותפים עסקיים</div>
+   <div>אירועי סוף שנה וחגים</div>
+   <div>אירועי השקה וחגיגות ארגוניות</div>
+  </div>
+  <p class="lead">אפשר להתאים את החוויה לאופי הארגון, לקהל המשתתפים ולמטרת האירוע.</p>
+  <p style="margin-top:28px"><a class="btn cta" href="#contact">לתיאום Restartrip Love לארגון שלכם</a></p>
+ </div>
+</section>
+<hr class="sep">
+
+<!-- 7. testimonials -->
+<section>
+ <div class="wrap">
+  <h2>מה אומרים <em class="gold">אחרי המופע</em></h2>
+  <div class="shots">
+   <img src="assets/t1.jpg" alt="המלצה"><img src="assets/t2.jpg" alt="המלצה"><img src="assets/t3.jpg" alt="המלצה"><img src="assets/t4.jpg" alt="המלצה"><img src="assets/t5.jpg" alt="המלצה"><img src="assets/t6.jpg" alt="המלצה"><img src="assets/t7.jpg" alt="המלצה"><img src="assets/t8.jpg" alt="המלצה"><img src="assets/t9.jpg" alt="המלצה"><img src="assets/t10.jpg" alt="המלצה">
+  </div>
+ </div>
+</section>
+
+<!-- 8-10. people -->
+<section class="glow">
+ <div class="wrap team">
+  <h2>מי <em class="gold">מאחורי המופע</em></h2>
+
+  <div class="card person">
+   <img src="assets/etty-portrait.jpg" alt="אטיקה אלקלעי">
+   <div>
+    <h3 class="gold">אטיקה, יוצרת המופע</h3>
+    <p class="role">מייסדת שיטת הריסטארט הקוונטי</p>
+    <p><strong>הי, נעים להכיר,</strong></p>
+    <p>אני אמא לשני ילדיי האהובים המופלאים, מורן ואיילה, ונשואה לחצי השני, האהבה שלי, חנן ארי.<br>סמנכ״לית משאבי אנוש לשעבר, יועצת ומלווה חברות וארגונים לפריצות דרך, יזמית, מייסדת שיטת הריסטארט הקוונטי לסנכרון מוח לב, לפריצות דרך לא הגיוניות במהירות יוצאת דופן.</p>
+    <p>כל פעם שאמרו לי ״זה לא אפשרי״ הפכתי את זה למציאות יוצאת דופן ואני מפיצה את השיטה, כי החזון שלי הוא שכל אדם ידע איך לייצר בעצמו מציאות שהיא מעבר לכל דמיון.</p>
+    <p>המופע נולד מתוך תשוקה לשלב בין שתי האהבות הגדולות שלי: הריסטארט הקוונטי ומוזיקה, והוא הדבר שאני הכי אוהבת לעשות!! אז אשמח מאוד להגיע איתו אליכם, לחוויה שאי אפשר להסביר במילים.</p>
+    <p class="sign">נתראה בקרוב,<br>אטיקה</p>
+   </div>
+  </div>
+
+  <div class="card person">
+   <img src="assets/shaul.jpg" alt="שאול לוין">
+   <div>
+    <h3 class="gold">שאול לוין</h3>
+    <p class="role">מוזיקה</p>
+    <p>מוזיקאי, דיג׳יי, יוצר ומפיק אירועים. יזם תרבות, מלווה ויועץ אישי ועסקי בעולמות התרבות, היצירה והאירועים. יוצר חוויות ומרחבים המחברים בין מוזיקה, ריפוי, תודעה, אמונה ומסורת.</p>
+   </div>
+  </div>
+
+  <div class="card">
+   <h3 class="gold" style="font-size:26px;margin-bottom:6px">MIS K</h3>
+   <p class="role" style="color:var(--gold);font-weight:600;margin-bottom:16px">אמנית הווידאו ארט במופע</p>
+   <p>הווידאו ארט במופע, יחד עם הריסטארט הקוונטי והמוזיקה, יוצרים חוויה רב חושית שפותחת בפניכם שער למציאות חדשה של אהבה, שבה הכול אפשרי.</p>
+   <p>מאחורי הווידאו ארט עומדת האמנית MIS K, שבעקבות תאונת דרכים קשה ותקופה של כאב וחוסר אונים, מצאה בבינה המלאכותית גשר מפתיע חזרה לחיים וליצירה.</p>
+   <p>היא דמיינה כדי להחלים ומתוך תהליך החלמה אישי ומורכב, יצרה עבורה דימויים שסייעו לה להתמודד, מעין ביופידבק באמצעות אמנות, המוביל להורדת פעילות המערכת הפרא-סימפתטית, להרגעת הגוף והתודעה ולהפחתת רמות הכאב בגוף.</p>
+   <p>יצירות אלו, המוצגות בין היתר בתערוכה ״מעבר לחושים״ במסעדת פאסטל שבמוזיאון תל אביב, יוצרות מרחב של ויסות חושי עמוק המאפשר לשחרר דפוסים ישנים, להתבונן בכאב מזווית של צמיחה, ולגעת ברגע ההווה באופן שמעיר את הנפש מבפנים.</p>
+   <p>הווידאו ארט עוצר הנשימה שיצרה הופך לחלק מהמסע של הריסטארט הקוונטי ומאפשר למוזיקה ולאהבה שנפתחת בתוככם לגעת במקומות שהמילים עוד לא הצליחו לספר.</p>
+  </div>
+ </div>
+</section>
+
+<!-- final cta -->
+<section id="contact" class="final">
+ <div class="wrap">
+  <img src="assets/show-logo.png" alt="Restartrip Love" style="width:min(340px,80%);margin:0 auto 24px">
+  <h2>רוצים להביא את <em class="gold">Restartrip Love</em> לארגון שלכם?</h2>
+  <p class="soft" style="margin-bottom:28px">דברו איתי ונתאים את החוויה לאירוע שלכם.</p>
+  <a class="btn cta" href="https://wa.me/972529539081?text=%D7%94%D7%99%D7%99%20%D7%90%D7%98%D7%99%D7%A7%D7%94%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A2%D7%9C%20Restartrip%20Love%20%D7%9C%D7%90%D7%A8%D7%92%D7%95%D7%9F%20%D7%A9%D7%9C%D7%A0%D7%95" target="_blank" rel="noopener">לתיאום Restartrip Love לארגון שלכם</a>
+ </div>
+</section>
+
+<footer>
+ <img src="assets/ettyka-logo.png" alt="Ettyka Alkalay">
+ © אטיקה אלקלעי · Restartrip Love
+</footer>
+
+<a class="wa-float" href="https://wa.me/972529539081?text=%D7%94%D7%99%D7%99%20%D7%90%D7%98%D7%99%D7%A7%D7%94%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A2%D7%9C%20Restartrip%20Love%20%D7%9C%D7%90%D7%A8%D7%92%D7%95%D7%9F%20%D7%A9%D7%9C%D7%A0%D7%95" target="_blank" rel="noopener" aria-label="וואטסאפ"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3M12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8M12 0a12 12 0 0 0-10.3 18L0 24l6.2-1.6A12 12 0 1 0 12 0"/></svg></a>
+
+<script>document.querySelectorAll('a.cta[href="#contact"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();document.getElementById('contact').scrollIntoView({behavior:'smooth'})}))</script>
+</body>
+</html>
